@@ -1,12 +1,12 @@
-# ai-skills
+# skill-ai
 
 Bộ skill cá nhân cho Claude Code, Codex, Gemini CLI và Antigravity: 985 skill + 166 subagent, gom từ các repo bên dưới.
 
 ## Cài
 
 ```bash
-git clone https://github.com/sou1406-ver/ai-skills.git
-cd ai-skills && bash install.sh
+git clone https://github.com/tien-giap29/skill-ai.git
+cd skill-ai && bash install.sh
 ```
 
 `install.sh` chép `skills/` vào `~/.claude/skills`, `~/.codex/skills`, `~/.gemini/skills`, `~/.gemini/antigravity/skills`, và `agents/` vào `~/.claude/agents`.
