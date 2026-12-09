@@ -1,6 +1,6 @@
 # skill-ai
 
-Bộ skill cá nhân cho Claude Code, Codex, Gemini CLI và Antigravity: 1027 skill + 166 subagent, gom từ các repo bên dưới.
+Bộ skill cá nhân cho Claude Code, Codex, Gemini CLI và Antigravity: 1033 skill + 166 subagent, gom từ các repo bên dưới.
 
 ## Cài
 
@@ -25,7 +25,7 @@ Tải nguyên các repo gốc: `bash tools/clone-repos.sh`
 | Chiến lược, kinh doanh | `biz-`, `startup-`, `wondel-` | alirezarezvani/claude-skills, ferdinandobons/startup-skill, wondelai/skills |
 | Chiến lược gia | `strat-`, `mck-`, `jez-`, `eg-`, `amp-` | aapersh/strategy-skills-for-claude, sruthir28/enterprise-ai-skills, jezweb/claude-skills, ericgandrade/claude-superskills, amplitude/builder-skills |
 | Web app | `sp-`, `addy-`, `vercel-`, `mp-`, `pedro-`, `supabase-`, `firebase-`, `cf-` | obra/superpowers, addyosmani/agent-skills, vercel-labs/agent-skills, mattpocock/skills, pedronauck/skills, supabase/agent-skills, firebase/agent-skills, cloudflare/skills |
-| Code gọn | `ponytail*` | DietrichGebert/ponytail |
+| Tiết kiệm token | `caveman*`, `ponytail*` | JuliusBrussee/caveman, DietrichGebert/ponytail |
 | Thiết kế UI | `impeccable`, `ui-ux-pro-max`, `uiux-`, `anthropic-` | pbakaus/impeccable, nextlevelbuilder/ui-ux-pro-max-skill, anthropics/skills |
 | Video | `remotion-`, `hyperframes*` | remotion-dev/skills, heygen-com/hyperframes |
 | Nghiên cứu, viết | `last30days`, `humanizer`, `anatomy` | mvanhorn/last30days-skill, blader/humanizer, wheresryan22/anatomy |
