@@ -1,6 +1,6 @@
 # skill-ai
 
-Bộ skill cá nhân cho Claude Code, Codex, Gemini CLI và Antigravity: 985 skill + 166 subagent, gom từ các repo bên dưới.
+Bộ skill cá nhân cho Claude Code, Codex, Gemini CLI và Antigravity: 1027 skill + 166 subagent, gom từ các repo bên dưới.
 
 ## Cài
 
@@ -23,6 +23,7 @@ Tải nguyên các repo gốc: `bash tools/clone-repos.sh`
 | Marketing | `cogny-`, `eric-`, `bw-`, `zubair-`, `brief-` | cognyai/claude-code-marketing-skills, ericosiu/ai-marketing-skills, BrianRWagner/ai-marketing-claude-code-skills, zubair-trabzada/ai-marketing-claude, guyaga/brief |
 | Brand | `brand-`, `cofoundy-` | arnabbagxd/brand-building-skills, cofoundy/brand-skills |
 | Chiến lược, kinh doanh | `biz-`, `startup-`, `wondel-` | alirezarezvani/claude-skills, ferdinandobons/startup-skill, wondelai/skills |
+| Chiến lược gia | `strat-`, `mck-`, `jez-`, `eg-`, `amp-` | aapersh/strategy-skills-for-claude, sruthir28/enterprise-ai-skills, jezweb/claude-skills, ericgandrade/claude-superskills, amplitude/builder-skills |
 | Web app | `sp-`, `addy-`, `vercel-`, `mp-`, `pedro-`, `supabase-`, `firebase-`, `cf-` | obra/superpowers, addyosmani/agent-skills, vercel-labs/agent-skills, mattpocock/skills, pedronauck/skills, supabase/agent-skills, firebase/agent-skills, cloudflare/skills |
 | Code gọn | `ponytail*` | DietrichGebert/ponytail |
 | Thiết kế UI | `impeccable`, `ui-ux-pro-max`, `uiux-`, `anthropic-` | pbakaus/impeccable, nextlevelbuilder/ui-ux-pro-max-skill, anthropics/skills |
